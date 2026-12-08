@@ -27,7 +27,6 @@ export default function BlogsPage() {
           <Link href="/projects" className="nav-pixel-link" style={{ flexShrink: 0 }}>projects</Link>
           <Link href="/experience" className="nav-pixel-link" style={{ flexShrink: 0 }}>experience</Link>
           <Link href="/blogs" className="nav-pixel-link" style={{ flexShrink: 0 }}>blogs</Link>
-          <Link href="/activity" className="nav-pixel-link" style={{ flexShrink: 0 }}>activity</Link>
         </div>
       </nav>
 
