@@ -7,7 +7,18 @@ export const viewport: Viewport = {
   maximumScale: 5,
 };
 
+const rawSiteUrl =
+  process.env.NEXT_PUBLIC_SITE_URL ||
+  process.env.VERCEL_PROJECT_PRODUCTION_URL ||
+  process.env.VERCEL_URL ||
+  "http://localhost:3000";
+
+const siteUrl = rawSiteUrl.startsWith("http")
+  ? rawSiteUrl
+  : `https://${rawSiteUrl}`;
+
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
   title: "Yash Goyal — CS'27 @ DTU",
   description: "Portfolio of Yash Goyal — CS student at Delhi Technological University, developer, and researcher at the intersection of neurology and deep learning.",
   keywords: ["Yash Goyal", "DTU", "portfolio", "CS student", "web developer", "deep learning"],
@@ -20,6 +31,11 @@ export const metadata: Metadata = {
     title: "Yash Goyal — CS'27 @ DTU",
     description: "Portfolio of Yash Goyal — developer and researcher.",
     type: "website",
+  },
+  twitter: {
+    card: "summary",
+    title: "Yash Goyal — CS'27 @ DTU",
+    description: "Portfolio of Yash Goyal — developer and researcher.",
   },
 };
 
