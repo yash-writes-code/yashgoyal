@@ -28,7 +28,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       publishedTime: post.metadata.date,
     },
     twitter: {
-      card: "summary",
+      card: "summary_large_image",
       title: post.metadata.title,
       description: post.metadata.description,
     },

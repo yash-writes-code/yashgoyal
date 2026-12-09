@@ -9,8 +9,11 @@ export const viewport: Viewport = {
 
 const rawSiteUrl =
   process.env.NEXT_PUBLIC_SITE_URL ||
+  process.env.SITE_URL ||
   process.env.VERCEL_PROJECT_PRODUCTION_URL ||
   process.env.VERCEL_URL ||
+  process.env.URL ||
+  process.env.CF_PAGES_URL ||
   "http://localhost:3000";
 
 const siteUrl = rawSiteUrl.startsWith("http")
@@ -33,7 +36,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: "Yash Goyal — CS'27 @ DTU",
     description: "Portfolio of Yash Goyal — developer and researcher.",
   },
